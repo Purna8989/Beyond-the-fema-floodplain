@@ -1,0 +1,14 @@
+numpy
+pandas
+geopandas
+shapely>=2
+pyproj
+rasterio
+scipy
+requests
+pyogrio
+matplotlib
+whitebox
+streamlit
+folium
+streamlit-folium
