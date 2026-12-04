@@ -1,5 +1,5 @@
 # Beyond the FEMA Floodplain : An automated data pipeline for flood-prediction features across Georgia
-<img width="1333" height="94" alt="image" src="https://github.com/user-attachments/assets/325c2820-f640-41a9-b7b8-7dabf369dfb1" />
+
 
 
 M.S. Data Science project, Georgia State University
